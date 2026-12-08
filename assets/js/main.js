@@ -21,7 +21,7 @@
       var next = currentTheme() === "dark" ? "light" : "dark";
       root.classList.add("no-transitions");
       root.setAttribute("data-theme", next);
-      try { localStorage.setItem("theme", next); } catch (e) {}
+      try { localStorage.setItem("ay-theme", next); } catch (e) {}
       syncToggle();
       window.setTimeout(function () { root.classList.remove("no-transitions"); }, 0);
     });
