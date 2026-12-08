@@ -1,6 +1,6 @@
 # Portfolio: Ashraf Aboalyazid
 
-Personal portfolio of Ashraf Aboalyazid, Data Engineer | Data Analyst. Live at https://agaboalyazid.github.io/Portfolio/
+Personal portfolio of Ashraf Aboalyazid, Data Engineer. Live at https://agaboalyazid.github.io/Portfolio/
 
 A static site: hand-written HTML, CSS and a small vanilla JavaScript file, served by GitHub Pages with no build step.
 
